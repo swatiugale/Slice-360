@@ -1,0 +1,24 @@
+{
+  "name": "slice360-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright end-to-end regression suite for the Slice OS merchant app (Slice360) – 187 test cases, read-only.",
+  "scripts": {
+    "auth": "playwright test --project=setup",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:core": "playwright test --grep @core",
+    "test:merchants": "playwright test --grep @merchant",
+    "test:module": "playwright test --grep",
+    "list": "playwright test --list",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.2"
+  }
+}
